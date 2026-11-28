@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gobble Run — a turkey escape game</title>
+<style>
+  html, body { margin: 0; padding: 0; background: #2b1a08; height: 100%; }
+  body { display: flex; align-items: center; justify-content: center; min-height: 100vh; }
+  #wrap { width: min(1280px, 100vw); }
+  canvas {
+    display: block; width: 100%; height: auto; background: #f7e3b0;
+    image-rendering: auto; cursor: crosshair;
+  }
+  #hint {
+    color: #f7e3b0; font: 14px Georgia, serif; text-align: center;
+    padding: 8px 0 0; margin: 0;
+  }
+</style>
+</head>
+<body>
+<div id="wrap">
+  <canvas id="game" width="1280" height="720" aria-label="Gobble Run game canvas"></canvas>
+  <p id="hint">Gobble Run — WASD / arrows or click to run &middot; P pause &middot; M mute &middot; R restart</p>
+</div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
